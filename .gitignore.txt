@@ -1,0 +1,42 @@
+# ==============================
+# Python / Machine Learning
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+*.pth  # Ignore les modèles lourds si vous préférez ne pas les upload
+
+# Fichiers de données brutes
+*.bin
+*.dat
+data_samples/large_*.npy
+
+# ==============================
+# AMD Xilinx Vitis HLS
+# ==============================
+*.prj
+solution*/
+.autopilot/
+*.log
+*.jou
+*.tbout
+
+# ==============================
+# AMD Xilinx Vivado
+# ==============================
+*.xpr
+*.os
+*.str
+*.backup*
+.Xil/
+ip_user_files/
+sim/
+*.sim/
+
+# Blocage des données lourdes
+*.npy
+*.csv
+*.mat
+*.bin
